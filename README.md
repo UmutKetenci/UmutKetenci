@@ -1,12 +1,17 @@
+# Umut Ketenci
 
-<div align="center">
-<h1 align="left">Hi 👋, I'm Umut</h1>
-<h3 align="left">A passionate frontend developer from Turkey/Australia</h3>
+Full Stack Engineer based in Sydney, Australia.
 
+## Skills
 
+| Area | Tools |
+| :--- | :--- |
+| Front end | Angular, Next.js, React, TypeScript, JavaScript, HTML, CSS |
+| Back end | C#, .NET |
+| Data | PostgreSQL |
+| Delivery | AWS, Docker, Docker Compose |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/umut-ketenci" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="umut-ketenci" height="30" width="40" /></a>
-</p>
-</div>
+## Contact
+
+* [umutketenci.com](https://umutketenci.com)
+* [LinkedIn](https://www.linkedin.com/in/umut-ketenci/)
